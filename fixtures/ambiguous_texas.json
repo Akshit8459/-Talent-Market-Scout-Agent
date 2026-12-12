@@ -1,0 +1,69 @@
+{
+  "results": [
+    {
+      "id": "us_se_001",
+      "title": "Software Engineer",
+      "company": {"display_name": "Dell Technologies"},
+      "location": {"display_name": "Austin, Texas"},
+      "created": "2026-12-10T10:00:00Z",
+      "contract_type": "permanent",
+      "contract_time": "full_time",
+      "salary_min": 120000,
+      "salary_max": 155000,
+      "description": "Build cloud services with Python, AWS, Kubernetes, and PostgreSQL.",
+      "redirect_url": "https://www.adzuna.com/jobs/details/us_se_001"
+    },
+    {
+      "id": "us_se_002",
+      "title": "Senior Software Engineer",
+      "company": {"display_name": "Indeed"},
+      "location": {"display_name": "Austin, TX"},
+      "created": "2026-12-09T12:00:00Z",
+      "contract_type": "permanent",
+      "contract_time": "full_time",
+      "salary_min": 150000,
+      "salary_max": 190000,
+      "description": "Distributed systems in Java, Python, Kafka, and Kubernetes.",
+      "redirect_url": "https://www.adzuna.com/jobs/details/us_se_002"
+    },
+    {
+      "id": "us_se_003",
+      "title": "Backend Software Engineer",
+      "company": {"display_name": "Oracle"},
+      "location": {"display_name": "Dallas, Texas"},
+      "created": "2026-12-08T15:00:00Z",
+      "contract_type": "permanent",
+      "contract_time": "full_time",
+      "salary_min": 130000,
+      "salary_max": 165000,
+      "description": "Backend microservices using Go, Docker, K8s, and Postgres.",
+      "redirect_url": "https://www.adzuna.com/jobs/details/us_se_003"
+    },
+    {
+      "id": "us_se_004",
+      "title": "Full Stack Software Engineer",
+      "company": {"display_name": "Atlassian"},
+      "location": {"display_name": "Remote, Texas"},
+      "created": "2026-12-07T09:30:00Z",
+      "contract_type": "permanent",
+      "contract_time": "full_time",
+      "salary_min": 140000,
+      "salary_max": 180000,
+      "description": "TypeScript, React.js, Node.js, and AWS.",
+      "redirect_url": "https://www.adzuna.com/jobs/details/us_se_004"
+    },
+    {
+      "id": "us_se_005",
+      "title": "Software Engineer (Contract)",
+      "company": {"display_name": "Apex Systems"},
+      "location": {"display_name": "Houston, Texas"},
+      "created": "2026-12-06T14:00:00Z",
+      "contract_type": "contract",
+      "contract_time": "full_time",
+      "salary_min": 75,
+      "salary_max": 95,
+      "description": "6-month contract role: Python, FastAPI, Docker, and AWS.",
+      "redirect_url": "https://www.adzuna.com/jobs/details/us_se_005"
+    }
+  ]
+}

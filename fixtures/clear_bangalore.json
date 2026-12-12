@@ -1,0 +1,69 @@
+{
+  "results": [
+    {
+      "id": "in_da_001",
+      "title": "Data Analyst",
+      "company": {"display_name": "Flipkart"},
+      "location": {"display_name": "Bangalore, Karnataka"},
+      "created": "2026-12-10T09:00:00Z",
+      "contract_type": "permanent",
+      "contract_time": "full_time",
+      "salary_min": 900000,
+      "salary_max": 1400000,
+      "description": "Looking for a Data Analyst proficient in SQL, Python, Power BI, and Excel to build dashboards.",
+      "redirect_url": "https://www.adzuna.in/jobs/details/in_da_001"
+    },
+    {
+      "id": "in_da_002",
+      "title": "Senior Data Analyst",
+      "company": {"display_name": "Swiggy"},
+      "location": {"display_name": "Bengaluru, Karnataka"},
+      "created": "2026-12-09T11:30:00Z",
+      "contract_type": "permanent",
+      "contract_time": "full_time",
+      "salary_min": 1400000,
+      "salary_max": 2000000,
+      "description": "Senior Data Analyst with strong PostgreSQL, Python, Tableau, and A/B testing experience.",
+      "redirect_url": "https://www.adzuna.in/jobs/details/in_da_002"
+    },
+    {
+      "id": "in_da_003",
+      "title": "Business Data Analyst",
+      "company": {"display_name": "Razorpay"},
+      "location": {"display_name": "Bangalore, India"},
+      "created": "2026-12-08T14:00:00Z",
+      "contract_type": "permanent",
+      "contract_time": "full_time",
+      "salary_min": 1000000,
+      "salary_max": 1500000,
+      "description": "Analyze fintech funnels using SQL, Postgres, Looker, and Python.",
+      "redirect_url": "https://www.adzuna.in/jobs/details/in_da_003"
+    },
+    {
+      "id": "in_da_004",
+      "title": "Data Analyst - Analytics",
+      "company": {"display_name": "CRED"},
+      "location": {"display_name": "Bangalore, Karnataka"},
+      "created": "2026-12-07T10:00:00Z",
+      "contract_type": "permanent",
+      "contract_time": "full_time",
+      "salary_min": 1200000,
+      "salary_max": 1800000,
+      "description": "Own product metrics using SQL, Python, dbt, and Snowflake.",
+      "redirect_url": "https://www.adzuna.in/jobs/details/in_da_004"
+    },
+    {
+      "id": "in_da_005",
+      "title": "Junior Data Analyst",
+      "company": {"display_name": "Meesho"},
+      "location": {"display_name": "Bangalore, Karnataka"},
+      "created": "2026-12-06T08:00:00Z",
+      "contract_type": "permanent",
+      "contract_time": "full_time",
+      "salary_min": 600000,
+      "salary_max": 900000,
+      "description": "Entry-level Data Analyst role requiring SQL, MS Excel, and PowerBI.",
+      "redirect_url": "https://www.adzuna.in/jobs/details/in_da_005"
+    }
+  ]
+}

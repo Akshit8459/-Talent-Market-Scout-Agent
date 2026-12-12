@@ -1,0 +1,1 @@
+in C:\Users\akshi\OneDrive\Desktop\-Talent-Market-Scout-Agent\src\scout\config.py -> LLM and Adzuna API keys to be provided and LLM Model Configurations to be done
