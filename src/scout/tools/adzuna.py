@@ -16,7 +16,9 @@ from tenacity import (
 )
 
 from scout import config
-
+# Add/change imports:
+from typing import Annotated, Any
+from langgraph.prebuilt import InjectedState
 
 class RateLimitError(Exception):
     """Raised on HTTP 429 to trigger tenacity exponential backoff."""
@@ -131,7 +133,7 @@ def search_jobs(
     country: str = "us",
     page: int = 1,
     days_back: int = 30,
-    thread_id: str = "default",
+    thread_id: Annotated[str, InjectedState("thread_id")] = "default",
 ) -> dict[str, Any]:
     """Search Adzuna for job postings matching role, location, and recency.
 
